@@ -1,40 +1,40 @@
 [
-    {
-        "datetime": 1795878737,
-        "files": [
-            {
-                "filename": "PixelOS_ziyi-17.0-20261128-1512.zip",
-                "os_patch_level": "2026-11-01",
-                "os_sdk_level": 37,
-                "sha256": "4c0ba667da44aba1468075c965e5024f2d47498252774740d329c5b9c463d5d1",
-                "size": 3134872027,
-                "url": "https://getfile.dokpub.com/yandex/get/https://disk.yandex.ru/d/rhfSgBYBfepKag",
-                "ota_property_files": "payload_metadata.bin:4529:216898,payload.bin:4529:3134864283,payload_properties.txt:3134868870:156,apex_info.pb:2191:1448,care_map.pb:3686:796,metadata:69:679,metadata.pb:816:1327                        "
-            }
-        ],
-        "type": "ci",
-        "version": "17.0",
-        "additional_images": [
-            {
-                "name": "recovery-ziyi_20261128_1512.img",
-                "SHA256": "7ab89d679c4f894ddaf26b0ef7fddf566097b4950d098fc04255e904409327e2",
-                "size": 104857600
-            },
-            {
-                "name": "dtbo-ziyi_20261128_1512.img",
-                "SHA256": "cc1c5bb87be957ef6076e481a88b598a724b719e6441d6c63ff2b3a37252c7b6",
-                "size": 25165824
-            },
-            {
-                "name": "boot-ziyi_20261128_1512.img",
-                "SHA256": "93f99ecf378f8ba98f44e081059690df0bc84ad12a1c64fe0bf16832dbc64628",
-                "size": 201326592
-            },
-            {
-                "name": "vendor_boot-ziyi_20261128_1512.img",
-                "SHA256": "79509d8b8b7931c6cd54a5300c322cb3325a8cde6e63a14493c16f2e46900884",
-                "size": 100663296
-            }
-        ]
-    }
+  {
+    "datetime": 1798086948,
+    "files": [
+      {
+        "filename": "PixelOS_ziyi-17.2-20261224-0435.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "sha256": "83fcf55c80c05ca788e72e98999a8f8472ce018d7d677df5fa30e17a6bd240c0",
+        "size": 3324560567,
+        "url": "https://getfile.dokpub.com/yandex/get/https://disk.yandex.ru/d/604vqvd6ApzXXg",
+        "ota_property_files": "payload_metadata.bin:4414:60706,payload.bin:4414:3324552939,payload_properties.txt:3324557411:155,apex_info.pb:2120:1451,care_map.pb:3618:749,metadata:69:670,metadata.pb:807:1265                        "
+      }
+    ],
+    "type": "ci",
+    "version": "17.2",
+    "additional_images": [
+      {
+        "name": "recovery-ziyi_20261224_0435.img",
+        "SHA256": "17641e28553f69b67e382775906d405016a0ed7ef6be5ff35b746a562ed9e106",
+        "size": 104857600
+      },
+      {
+        "name": "dtbo-ziyi_20261224_0435.img",
+        "SHA256": "f080d929087f6eaaaa5f1db205ac67a46b625727deada454321a5d3889a96ada",
+        "size": 25165824
+      },
+      {
+        "name": "boot-ziyi_20261224_0435.img",
+        "SHA256": "32e0a687d6a7b92c6d014fa77593bedfc300ff43c7f01bda5759d83d652cd817",
+        "size": 201326592
+      },
+      {
+        "name": "vendor_boot-ziyi_20261224_0435.img",
+        "SHA256": "273b7ce319bed28f323f561ffdecb14054305d1e3e6e1fc002b414bdf0efe998",
+        "size": 100663296
+      }
+    ]
+  }
 ]
