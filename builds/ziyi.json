@@ -1,38 +1,38 @@
 [
   {
-    "datetime": 1798471411,
+    "datetime": 1798612534,
     "files": [
       {
-        "filename": "PixelOS_ziyi-17.2-20261228-1523.zip",
+        "filename": "PixelOS_ziyi-17.2-20261230-0635.zip",
         "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "sha256": "88e026ff19d0529ceb17e686cc0f7ddc9e78f5a7460aff39d749213254d81a0b",
-        "size": 3324563664,
-        "url": "https://getfile.dokpub.com/yandex/get/https://disk.yandex.ru/d/-o8jELPRDNBoDQ",
-        "ota_property_files": "payload_metadata.bin:4414:60706,payload.bin:4414:3324556036,payload_properties.txt:3324560508:155,apex_info.pb:2120:1451,care_map.pb:3618:749,metadata:69:670,metadata.pb:807:1265                        "
+        "sha256": "7fdbeec298f2a1913e8f005ac977a9b4d7c2f335d07adb04d0da2611e06fcfeb",
+        "size": 3333092164,
+        "url": "https://getfile.dokpub.com/yandex/get/https://disk.yandex.ru/d/CN0ZazEcRHawBQ",
+        "ota_property_files": "payload_metadata.bin:4414:60793,payload.bin:4414:3333084536,payload_properties.txt:3333089008:155,apex_info.pb:2120:1451,care_map.pb:3618:749,metadata:69:670,metadata.pb:807:1265                        "
       }
     ],
     "type": "ci",
     "version": "17.2",
     "additional_images": [
       {
-        "name": "recovery-ziyi_20261228_1523.img",
-        "SHA256": "92e4b978a9ba99d7fdfdb6b01abd4222754f10cdab4d77241fc2a07b8cc17f9e",
+        "name": "recovery-ziyi_20261230_0635.img",
+        "SHA256": "18099e311e55fd31607a67cb8f79a7173a3d047981d019dd28cae769d488f932",
         "size": 104857600
       },
       {
-        "name": "dtbo-ziyi_20261228_1523.img",
-        "SHA256": "41bc5de6be0f062c1c3c89a492a507f82d219c276b63858068bd31df91db45a2",
+        "name": "dtbo-ziyi_20261230_0635.img",
+        "SHA256": "2aeec5b05bac5b128d1befa818850e1cd4e3a9a81267d9220831651974fce6a9",
         "size": 25165824
       },
       {
-        "name": "boot-ziyi_20261228_1523.img",
-        "SHA256": "22399336f3634d3f7a4d1248eb5fe376094329f41624f0c78b8dfe9dc2b0d0eb",
+        "name": "boot-ziyi_20261230_0635.img",
+        "SHA256": "53c6f1b73b9337d122124062dd09b3f9c07a36d29d33ec138332720302cd133a",
         "size": 201326592
       },
       {
-        "name": "vendor_boot-ziyi_20261228_1523.img",
-        "SHA256": "280de02970d0572affaba83bf99600eb9a4298a113b6bee1187eb19fc81348e6",
+        "name": "vendor_boot-ziyi_20261230_0635.img",
+        "SHA256": "4b0d488eac5adc9e7b7d34a62c2237d25564747bff4ef863b98b31c5dcd73743",
         "size": 100663296
       }
     ]
